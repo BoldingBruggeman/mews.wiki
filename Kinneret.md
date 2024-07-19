@@ -59,7 +59,7 @@ An inherent issue with the sigma-coordinate models are the pressure-gradient
 
 * As 1 - but with 15 vertical layers
 
-![run8_temp](https://github.com/user-attachments/assets/b067bb7a-be53-4c26-989e-10fa9194daa2)
+![run8_temp](https://github.com/user-attachments/assets/2ff7a644-aea4-4e06-896d-87b62881ca8e)
 
 ## Run 9
 
